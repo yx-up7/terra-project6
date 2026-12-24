@@ -1,212 +1,252 @@
-# 🌍 Terra – The Thermal Story of Earth
+# 🌍 Terra — The Thermal Story of Earth
 
-**Terra** is an interactive web platform that visualizes Earth's thermal data on a dynamic 3D globe. Users can explore temperature changes across different years and months through an intuitive heatmap interface.
+**Terra** is an interactive 3D web platform that visualizes land surface temperature data from NASA's Terra satellite. Through a rotating 3D globe and time-based heatmap visualizations, users can explore Earth's thermal patterns across different periods and compare them with a historical baseline.
 
-The project aims to tell a scientific story about our planet in a visual and engaging way, raising awareness about climate change and its impact. Terra combines data-driven storytelling with an educational game (currently under development), where players run through a polluted environment, collect trees, and plant them at the end of each level—reinforcing the message that increasing green cover is essential to combat pollution and restore balance.
+Developed as part of the **NASA Space Apps Challenge — "Animation Celebration of Terra Data!"**, Terra transforms scientific data into an accessible visual experience that encourages environmental awareness through interactive storytelling.
 
-## 🎯 Project Goal
+<p align="center">
+  <img src="temp_map_2024-01.png" alt="Terra temperature visualization" width="80%">
+</p>
 
-The primary goal of Terra is to make surface temperature data accessible to the general public, allowing users to understand how Earth's surface temperatures have changed over time. By visualizing this data in an intuitive and engaging way, the project aims to raise awareness about environmental transformations and their impact on our planet.
+## 📑 Table of Contents
 
-In addition, Terra includes an educational game (currently under development) designed to promote environmental consciousness—especially among children. Through interactive gameplay, players learn how pollution affects the Earth and how planting trees can help restore ecological balance.
+- [Project Overview](#-project-overview)
+- [NASA Space Apps Challenge](#-nasa-space-apps-challenge)
+- [Key Features](#-key-features)
+- [NASA Data](#-nasa-data--processing)
+- [Data Comparison](#-data-comparison)
+- [Technologies Used](#-technologies-used)
+- [Project Components](#-project-components)
+- [How to Use](#-how-to-use)
+- [Team Members](#-team-members)
+- [Future Improvements](#-future-improvements)
+- [Presentation](#-presentation)
 
-## 🧪 NASA Challenge: Animation Celebration of Terra Data!
+## 🌎 Project Overview
 
-This project addresses the NASA Space Apps Challenge titled **"Animation Celebration of Terra Data!"**, which celebrates the 25th anniversary of NASA’s Terra satellite. Terra has collected over 9,000 days of Earth science data through five continuously operating instruments, offering insights into surface temperature, pollution, urban growth, and more.
+Terra aims to make Earth observation data easier to explore and understand.
 
-The challenge invites participants to use data from any of Terra’s instruments to create an animated product that tells an Earth science story and highlights its impact on people, communities, or the environment.
+The platform uses a 3D interactive globe to present land surface temperature patterns derived from NASA's Terra satellite data. Users can select available years and months, view the corresponding thermal visualization, and explore differences against a historical reference period.
 
-**Terra (our project)** directly responds to this challenge by:
-- **Visualizing surface temperature data** from Terra’s MODIS instrument on a 3D interactive globe.
-- **Animating changes over time** by year and month, allowing users to explore how Earth's surface has warmed.
-- **Making the data accessible to the public**, especially non-scientists, through intuitive design and storytelling.
-- **Adding a gamified experience** (currently under development) where players avoid pollution and plant trees—reinforcing the environmental message in a playful, educational format.
+The project also explores environmental education through a companion game currently under development, where players navigate polluted environments, collect trees, and plant them to communicate the importance of environmental restoration.
 
-By combining scientific data with visual storytelling and interactive gameplay, our project transforms raw datasets into a compelling experience that raises awareness and inspires action.
+## 🛰️ NASA Space Apps Challenge
 
-## 🗺️ Solution Description
+Terra was created in response to the NASA Space Apps Challenge titled **"Animation Celebration of Terra Data!"**, which celebrates the 25th anniversary of NASA's Terra satellite.
 
-Terra is a web-based platform that visualizes surface temperature data from NASA’s Terra satellite using the MOD11C2 dataset. The core of the solution is a 3D interactive globe that displays heatmap overlays based on the selected year and month, allowing users to explore how Earth's surface temperatures have changed over time.
+The challenge encourages participants to use Terra's scientific datasets to create animated or interactive products that communicate Earth science stories and their impact on people, communities, and the environment.
 
-The platform is designed to be intuitive and accessible to non-scientific audiences. Users can rotate the globe, zoom in and out, and select specific timeframes to explore thermal patterns across the planet. This visual storytelling approach helps bridge the gap between raw scientific data and public understanding.
+Our project addresses this challenge by:
 
-To further enhance engagement and environmental awareness, Terra includes an educational game (currently under development). In the game, players run through a polluted environment, avoiding harmful elements and collecting trees. At the end of each level, they plant the trees they’ve gathered—reinforcing the message that increasing green cover is essential to restoring ecological balance.
+- Visualizing land surface temperature data from Terra's MODIS instrument.
+- Presenting thermal patterns through an interactive 3D globe.
+- Allowing users to explore different time periods.
+- Comparing selected data with a historical reference.
+- Communicating environmental topics through visual storytelling.
 
-Together, the visualization and game form a unified experience that educates, inspires, and empowers users to understand and act on the environmental changes affecting our planet.
+## ✨ Key Features
 
-## 🛰️ NASA Data Used
+### 🌐 Interactive 3D Globe
 
-We used the **MOD11C2** dataset from NASA’s Terra satellite, specifically from the MODIS (Moderate Resolution Imaging Spectroradiometer) instrument. This dataset provides global 8-day composites of **Land Surface Temperature (LST)** and **Emissivity** at a spatial resolution of 0.05 degrees (~5.6 km).
+- Explore Earth through a 3D globe.
+- Rotate and zoom to inspect the planet.
+- Display temperature-related visualizations on the globe.
 
-Key properties:
-- **Source:** MODIS instrument onboard Terra satellite  
-- **Product Name:** MOD11C2 – Land Surface Temperature/Emissivity 8-Day L3 Global 0.05Deg CMG  
-- **Temporal Coverage:** February 2000 – Present  
-- **Temporal Resolution:** 8-day intervals  
-- **Spatial Resolution:** 0.05° (~5.6 km)  
-- **Format:** HDF, converted to JSON for visualization
+### 📅 Time-Based Exploration
 
-We extracted and processed the surface temperature values from this dataset to generate heatmap overlays on a 3D globe. This allowed us to animate temperature changes over time and present them in a format that is both scientifically accurate and visually engaging.
+- Select a year and month from the available options.
+- Submit the selected period to display its visualization.
+- Explore the available historical and recent datasets.
 
-To support data processing, we developed a lightweight analytical server capable of parsing MOD11C2 files, filtering temperature values, and preparing structured outputs for visualization. While this server is not publicly accessible through the website, it can analyze any valid dataset provided to it—making it a flexible backend tool for future expansion or integration.
+### 🌡️ Temperature Visualization
+
+- Display global land surface temperature patterns.
+- Use color-based heatmaps to distinguish warmer and cooler regions.
+- Present scientific information in an accessible visual format.
+
+### 📊 Historical Comparison
+
+- Compare a selected period with the February 2000 reference dataset.
+- Explore the visual differences between the historical reference and the selected period.
+
+### 🎮 Educational Game — In Development
+
+A companion educational game is being developed separately.
+
+Its concept includes:
+
+- Navigating through a polluted environment.
+- Avoiding obstacles and harmful elements.
+- Collecting trees throughout the level.
+- Planting collected trees at the end of each level.
+
+The game is currently a separate development component and is not integrated into the public web platform.
+
+## 🛰️ NASA Data & Processing
+
+Terra uses the **MOD11C2** dataset from NASA's Terra satellite, collected by the MODIS (Moderate Resolution Imaging Spectroradiometer) instrument.
+
+MOD11C2 provides global 8-day composites of **Land Surface Temperature (LST)** and emissivity.
+
+| Property | Description |
+|---|---|
+| Satellite | NASA Terra |
+| Instrument | MODIS |
+| Dataset | MOD11C2 |
+| Product | Land Surface Temperature / Emissivity 8-Day L3 Global 0.05° CMG |
+| Temporal Coverage | February 2000 – Present |
+| Temporal Resolution | 8-day composites |
+| Spatial Resolution | 0.05° (approximately 5.6 km) |
+| Original Format | HDF |
+| Visualization Data | JSON |
+
+### Data Processing Workflow
+
+The project uses processed temperature data to generate visualizations for the web platform.
+
+The broader project also includes a separate Python-based analytical component intended to:
+
+1. Read MOD11C2 HDF files.
+2. Extract and filter land surface temperature values.
+3. Prepare structured data.
+4. Export processed results in JSON format.
+
+**Note:** The Python analytical component is separate from the public website. The current web visualization uses preprocessed data rather than automatically receiving datasets from the analytical server.
+
+> **Scientific note:** MOD11C2 represents land surface temperature, not air temperature. The visualization should therefore be interpreted as surface temperature patterns, not direct measurements of atmospheric temperature.
+
+## 📊 Data Comparison
+
+One of Terra's visualization features presents a comparison between a selected period and a historical reference from February 2000.
+
+The repository includes sample temperature map files for the historical reference and multiple months from 2024 and 2025.
+
+### Historical Reference — February 2000
+
+<p align="center">
+  <img src="temp_map_2000-02.png" alt="February 2000 reference temperature map" width="80%">
+</p>
+
+### Example — 2024
+
+<p align="center">
+  <img src="temp_map_2024-01.png" alt="January 2024 temperature map" width="80%">
+</p>
+
+### Example — 2025
+
+<p align="center">
+  <img src="temp_map_2025-09.png" alt="September 2025 temperature map" width="80%">
+</p>
+
+These images are examples of the datasets included in the repository, not a complete representation of every available date.
 
 ## 🛠️ Technologies Used
 
-Terra combines multiple technologies across web development, data analysis, animation, and game design:
+### Web Development
+- **HTML5** — Web page structure.
+- **CSS3** — Styling and visual presentation.
+- **JavaScript** — Application logic and interactivity.
+- **Three.js** — 3D globe rendering and visualization.
+- **GitHub Pages** — Web hosting.
 
-### 🌐 Web Platform
-- **HTML, CSS, JavaScript** – Core structure and styling of the interactive website.
-- **Three.js** – Used to render the 3D globe and apply heatmap overlays based on surface temperature data.
-- **GitHub Pages** – Hosting the public-facing version of the visualization.
+### Data Analysis
+- **Python** — Separate analytical data-processing component.
+- **HDF** — Original scientific dataset format.
+- **JSON** — Structured data for visualization.
 
-### 🧪 Data Analysis
-- **Python** – Used to build a separate analytical server capable of parsing MOD11C2 datasets, filtering temperature values, and preparing structured outputs.
-- *Note:* This server is not publicly connected to the website but can analyze datasets when provided manually.
+### 3D Modeling & Animation
+- **Blender** — 3D assets and animations for project storytelling and presentation.
 
-### 🎞️ Animation
-- **Blender** – Used to create visual assets and animations for storytelling and presentation purposes.
+### Game Development
+- **Unity** — Educational game development.
+- **C#** — Game logic and interactions.
 
-### 🎮 Game Development
-- **Unity** – Engine used to build the educational game.
-- **C#** – Programming language used to implement game logic, interactions, and environmental effects.
+## 🧩 Project Components
 
-This multi-layered tech stack allows Terra to deliver a rich, interactive experience that blends scientific data with visual storytelling and playful learning.
+Terra brings together several components developed for different purposes:
 
-## 🎮 Educational Game
+| Component | Purpose | Status |
+|---|---|---|
+| Web Visualization | Interactive globe and temperature exploration | Available in repository |
+| Data Processing | HDF parsing and JSON preparation | Separate component |
+| 3D Assets & Animation | Visual assets and storytelling | Supporting component |
+| Educational Game | Environmental awareness through gameplay | In Development |
 
-As part of Terra’s mission to raise environmental awareness, we are developing an educational game designed to engage users—especially children—in learning how pollution affects the planet and how planting trees can help restore ecological balance.
+The analytical server and educational game are not automatically integrated into the current web application.
 
-### 🧩 Game Concept
-Players run through a polluted environment filled with obstacles and harmful elements. Along the way, they collect trees scattered throughout the level. At the end of each run, the collected trees are planted in a clean zone, visually reinforcing the idea that individual actions can contribute to healing the Earth.
+## 🚀 How to Use
 
-The game is designed to be simple, intuitive, and emotionally impactful. It complements the scientific visualization by turning environmental awareness into an interactive experience.
+### Web Visualization
 
-### 🛠️ Technologies Used
-- **Unity** – Game engine used to build the interactive experience.
-- **C#** – Programming language used for game logic and mechanics.
-- **Blender** – Used to create 3D assets and animations for the game environment and characters.
+The repository contains the web application files.
 
-The game is currently under development and will be integrated into the Terra platform in future versions.
+To explore the project locally:
 
-## 📦 How to Run the Project
+1. Clone the repository:
 
-### 🌐 Web Visualization
+   ```bash
+   git clone https://github.com/yx-up/terra-project6.git
+   ```
 
-The public-facing visualization is hosted online and can be accessed directly through the browser. No installation is required.
+2. Navigate to the project directory:
 
-#### 🔧 Features:
-- **Year & Month Selection:** Users choose a specific year and month using dropdown menus.
-- **Thermal Visualization:** Upon clicking "Submit," the platform displays a heatmap of global surface temperatures for the selected time period.
-- **Interactive Globe:** Users can rotate and zoom the 3D globe to explore temperature patterns across different regions.
-- **Color Legend:** Brighter colors indicate warmer areas, while darker tones represent cooler zones.
+   ```bash
+   cd terra-project6
+   ```
 
-> ⚠️ Note: The visualization is based on preprocessed data. Real-time dataset uploads or anomaly detection are not supported in the current version.
+3. Open `index.html` in a modern web browser.
 
----
+The project uses its bundled frontend assets and preprocessed data files.
 
-### 🧪 Analytical Server (Local Use Only)
+### Exploring the Visualization
 
-A separate Python-based server is available for internal data analysis. This server is not connected to the public website but can process MOD11C2 files manually.
+1. Open the Terra web page.
+2. Select an available year.
+3. Select a month.
+4. Click **Submit**.
+5. Explore the resulting visualization using the interactive globe.
+6. Inspect the comparison with the February 2000 reference.
 
-#### 🛠️ Capabilities:
-- Accepts MOD11C2 HDF files as input
-- Parses and filters surface temperature values
-- Outputs structured JSON data for visualization or further processing
-
-> This tool is intended for backend use and future scalability. It enables the team to prepare new datasets or extend the visualization with additional layers.
-
----
-
-### 🎮 Educational Game
-
-The game is currently under development and not yet integrated into the website. It runs as a standalone Unity application.
-
-#### 🕹️ To Run:
-- Open the Unity project in the Unity Editor
-- Build and run the game for your target platform (Windows recommended)
-- Control the player to avoid pollution and collect trees
-
-> The game will be linked to the Terra platform in future versions to create a unified educational experience.
-
-## 📦 How to Run the Project
-
-### 🌐 Web Visualization
-
-The public-facing visualization is hosted online and can be accessed directly through the browser. No installation is required.
-
-#### 🔧 Features:
-- **Year & Month Selection:** Users choose a specific year and month using dropdown menus.
-- **Thermal Visualization:** Upon clicking "Submit," the platform displays a heatmap of global surface temperatures for the selected time period.
-- **Interactive Globe:** Users can rotate and zoom the 3D globe to explore temperature patterns across different regions.
-- **Color Legend:** Brighter colors indicate warmer areas, while darker tones represent cooler zones.
-
-
----
-
-### 🧪 Analytical Server (Local Use Only)
-
-A separate Python-based server is available for internal data analysis. This server is not connected to the public website but can process MOD11C2 files manually.
-
-#### 🛠️ Capabilities:
-- Accepts MOD11C2 HDF files as input
-- Parses and filters surface temperature values
-- Outputs structured JSON data for visualization or further processing
-
-> This tool is intended for backend use and future scalability. It enables the team to prepare new datasets or extend the visualization with additional layers.
-
----
-
-### 🎮 Educational Game
-
-The game is currently under development and not yet integrated into the website. It runs as a standalone Unity application.
-
-#### 🕹️ To Run:
-- Open the Unity project in the Unity Editor
-- Build and run the game for your target platform (Windows recommended)
-- Control the player to avoid pollution and collect trees
-
-> The game will be linked to the Terra platform in future versions to create a unified educational experience.
-
-## 🎥 Presentation Materials
-
-To support and explain our project, we’ve prepared the following materials:
-
-- **📽️ Presentation Video:** A recorded walkthrough of the Terra platform, explaining its features, data sources, and environmental goals.  
-  [Watch the video here](https://your-video-link.com)
-
-- **📊 Slide Deck:** The official slides submitted to NASA Space Apps, detailing the challenge, our solution, technologies used, and future roadmap.  
-  [View the slides here][https://your-slides-link.com](https://drive.google.com/file/d/1qynu3EI18X5k18qKDNXbsiAOhwQ-wWmm/view?usp=sharing)
-
-These materials provide a complete overview of Terra’s mission, design, and impact, and are intended to complement the technical documentation and user experience.
+> The currently available data and time selections depend on the datasets included in the repository. Real-time NASA data ingestion is not part of the current web application.
 
 ## 👥 Team Members
 
-This project was built by a collaborative team of developers, designers, and creatives:
+Terra was developed through a collaborative effort combining web development, data analysis, game development, animation, and visual design.
 
-- **Omar** – Data analyst and backend logic  
-- **Yanal** – Web developer and interface integrator  
-- **Saif** – Game developer and Unity programmer  
-- **Osama** – Animator and Blender asset creator  
-- **Hananda** – Presenter and media coordinator  
-- **Basel** – Graphic designer and visual identity lead
+| Team Member | Contribution |
+|---|---|
+| Omar Abu Jarboush | Data analysis and backend logic |
+| Yanal Abed | Web development and interface integration |
+| Saif Kharashqa | Game development and Unity |
+| Osama Abu Awad | Animation and Blender assets |
+| Mohammed Hanandeh | Presentation and media coordination |
+| Basel Rashdan | Graphic design and visual identity |
 
-Each member contributed a unique skillset to bring Terra to life—from data processing and 3D visualization to gameplay and storytelling.
+## 🔮 Future Improvements
 
+- Connect the analytical server with the web visualization.
+- Automate the processing and integration of new NASA datasets.
+- Expand the available historical data.
+- Improve the scientific interpretation of temperature comparisons.
+- Complete the educational game.
+- Integrate the game into the Terra platform.
+- Add more interactive data layers and educational content.
 
-## 🏆 Why This Project Should Win
+## 📚 Presentation
 
-Terra isn’t just a technical solution—it’s a message, a mission, and a movement.
+Explore the project presentation:
 
-In a world facing rising temperatures, shrinking forests, and growing disconnection from nature, Terra brings Earth’s story back into focus. By visualizing real surface temperature data from NASA’s Terra satellite, we help people see what’s happening to their planet—not through charts or reports, but through an interactive globe they can explore, understand, and connect with.
+[View Terra Presentation Slides](https://drive.google.com/file/d/1qynu3EI18X5k18qKDNXbsiAOhwQ-wWmm/view?usp=sharing)
 
-But we didn’t stop there.
+## 🌱 Final Thoughts
 
-We added a game that turns environmental awareness into action. Players don’t just learn—they *feel* the urgency. They run through pollution, collect trees, and replant hope. It’s simple, powerful, and unforgettable—especially for the next generation.
+Terra explores how scientific data can become an engaging and accessible experience.
 
-Our project:
-- **Serves the environment** by highlighting climate patterns and encouraging reforestation.
-- **Protects the future** by educating users in a way that’s engaging and emotionally resonant.
-- **Raises awareness** by making scientific data accessible to everyone, not just researchers.
-- **Empowers action** by turning knowledge into gameplay, and gameplay into impact.
+By combining NASA Earth observation data, interactive 3D visualization, and environmental storytelling, the project aims to help people better understand the planet and the environmental changes shaping it.
 
-Terra is built with heart, science, and vision. It’s not just about winning a challenge—it’s about helping people win back their planet.
+**Explore the data. Understand the planet. Inspire change.**
+
+---
+
+*Developed as part of the NASA Space Apps Challenge.*
